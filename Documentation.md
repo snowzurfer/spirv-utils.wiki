@@ -9,6 +9,7 @@ Stream of instructions which can be manipulated via iterators.
 Single entry in stream of instructions. Can be used to manipulate the instruction and append new instructions before or after.
 
 The insert functions do not check for syntax of the argument instruction stream.
+The insert functions insert new instruction streams in LIFO order.
 
 ## Functions
 ### `sut::OpcodeStream(...)`
