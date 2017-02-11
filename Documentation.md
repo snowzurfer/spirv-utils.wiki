@@ -1,4 +1,3 @@
-# Documentation
 Most of the interface is self-explanatory; please refer to `spirv-utils.h` to see the documentation.
 
 Noteworthy functions and their behaviour/design are explained here.
