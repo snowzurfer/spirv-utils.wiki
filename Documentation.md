@@ -17,6 +17,7 @@ The insert functions do not check for syntax of the argument instruction stream.
 * Throw:
   * `sut::InvalidStream`: when the stream of words contains errors.
   * `sut::InvalidParameter`: when the parameters passed to the ctor are not valid.
+
 Example:
 ```cpp
 ...
@@ -24,10 +25,12 @@ Example:
 sut::OpcodeStream(nullptr, 0);
 ...
 ```
+
 ### `sut::OpcodeIterator::Remove()`
 * Remove the current instruction
 * Throw:
-  * `sut::InvalidOperation`: when remove is called more than once or after a replace operation
+  * `sut::InvalidOperation`: when remove is called more than once or after a replace operation.
+
 Example:
 ```cpp
 ...
@@ -46,7 +49,8 @@ i.Remove();
 ### `sut::OpcodeIterator::Replace(...)`
 * Replace the current instruction with another one or more than one if the passed stream of words contains more than one
 * Throw:
-  * `sut::InvalidOperation`: when replace is called more than once or after a remove operation
+  * `sut::InvalidOperation`: when replace is called more than once or after a remove operation.
+
 Example:
 ```cpp
 ...
